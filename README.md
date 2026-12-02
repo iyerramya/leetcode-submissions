@@ -33,6 +33,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0684-redundant-connection](https://github.com/iyerramya/leetcode-submissions/tree/main/0684-redundant-connection/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/iyerramya/leetcode-submissions/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [1302-deepest-leaves-sum](https://github.com/iyerramya/leetcode-submissions/tree/main/1302-deepest-leaves-sum/) | Medium |
+| [1462-course-schedule-iv](https://github.com/iyerramya/leetcode-submissions/tree/main/1462-course-schedule-iv/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -54,6 +55,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0684-redundant-connection](https://github.com/iyerramya/leetcode-submissions/tree/main/0684-redundant-connection/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/iyerramya/leetcode-submissions/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [1302-deepest-leaves-sum](https://github.com/iyerramya/leetcode-submissions/tree/main/1302-deepest-leaves-sum/) | Medium |
+| [1462-course-schedule-iv](https://github.com/iyerramya/leetcode-submissions/tree/main/1462-course-schedule-iv/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -172,6 +174,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0684-redundant-connection](https://github.com/iyerramya/leetcode-submissions/tree/main/0684-redundant-connection/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/iyerramya/leetcode-submissions/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [0997-find-the-town-judge](https://github.com/iyerramya/leetcode-submissions/tree/main/0997-find-the-town-judge/) | Easy |
+| [1462-course-schedule-iv](https://github.com/iyerramya/leetcode-submissions/tree/main/1462-course-schedule-iv/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -337,6 +340,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/iyerramya/leetcode-submissions/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/iyerramya/leetcode-submissions/tree/main/0210-course-schedule-ii/) | Medium |
+| [1462-course-schedule-iv](https://github.com/iyerramya/leetcode-submissions/tree/main/1462-course-schedule-iv/) | Medium |
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
