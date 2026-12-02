@@ -1,34 +1,37 @@
-class Solution {
+public class Solution {
     public List<Boolean> checkIfPrerequisite(int numCourses, int[][] prerequisites, int[][] queries) {
-        List<List<Integer>> adjList = new ArrayList<>();
-        for(int i =0; i<numCourses; i++) {
-            adjList.add(new ArrayList<>());
+        List<Set<Integer>> adj = new ArrayList<>();
+        List<Set<Integer>> isPrereq = new ArrayList<>();
+        int[] indegree = new int[numCourses];
+        for (int i = 0; i < numCourses; i++) {
+            adj.add(new HashSet<>());
+            isPrereq.add(new HashSet<>());
         }
 
-        for(int i=0; i<prerequisites.length; i++) {
-            adjList.get(prerequisites[i][0]).add(prerequisites[i][1]);
+        for (int[] pre : prerequisites) {
+            adj.get(pre[0]).add(pre[1]);
+            indegree[pre[1]]++;
+        }
+
+        Queue<Integer> q = new LinkedList<>();
+        for (int i = 0; i < numCourses; i++) {
+            if (indegree[i] == 0) q.offer(i);
+        }
+
+        while (!q.isEmpty()) {
+            int node = q.poll();
+            for (int neighbor : adj.get(node)) {
+                isPrereq.get(neighbor).add(node);
+                isPrereq.get(neighbor).addAll(isPrereq.get(node));
+                indegree[neighbor]--;
+                if (indegree[neighbor] == 0) q.offer(neighbor);
+            }
         }
 
         List<Boolean> res = new ArrayList<>();
-
-        for(int[] query: queries) {
-            Queue<Integer> q = new LinkedList<>();
-            q.add(query[0]);
-            boolean canReach = false;
-            while(!q.isEmpty()) {
-                int curr = q.poll();
-                if(curr == query[1]) {
-                    canReach = true;
-                    break;
-                } else {
-                    for(int nei: adjList.get(curr)) {
-                        q.offer(nei);
-                    }
-                }
-            }
-            res.add(canReach);
+        for (int[] query : queries) {
+            res.add(isPrereq.get(query[1]).contains(query[0]));
         }
-
         return res;
     }
 }
